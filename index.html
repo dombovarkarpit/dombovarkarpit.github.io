@@ -31,6 +31,14 @@
     @media(max-width:900px){.service-detail-grid{grid-template-columns:1fr 1fr}.service-detail-benefits{grid-column:1/-1}}
     @media(max-width:620px){.service-detail-grid{grid-template-columns:1fr;gap:16px;margin-top:28px}.service-detail-card{padding:26px 22px}.service-detail-benefits{grid-column:auto}.service-detail-note{align-items:flex-start;flex-direction:column;gap:14px;padding:22px}}
   </style>
+  <style>
+    /* A harmadik inspirációs kép: kárpitozott fotel */
+    .gallery-image.gallery-three {
+      background-image: url("fotel-hangulatkep.png") !important;
+      background-size: cover;
+      background-position: center center;
+    }
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -139,7 +147,7 @@
       <div class="gallery-grid">
         <div class="gallery-image gallery-one" role="img" aria-label="Klasszikus bézs kárpitozott fotel"></div>
         <div class="gallery-image gallery-two" role="img" aria-label="Elegáns, barna kárpitozott kanapé"></div>
-        <div class="gallery-image gallery-three" role="img" aria-label="Kárpitozott szék részlete"></div>
+        <div class="gallery-image gallery-three" role="img" aria-label="Taupe színű, kárpitozott fotel világoskék háttér előtt"></div>
       </div>
       <p class="gallery-caption">A képek egyelőre hangulatképek, nem a vállalkozás saját referenciamunkái.</p>
       <div class="gallery-more-wrap"><a class="button button-dark" href="referenciak.html" target="_blank" rel="noopener noreferrer">További képek <span>↗</span></a></div>
@@ -181,12 +189,12 @@
         <a href="tel:+36702662620">+36 70 266 2620</a>
       </div>
       <div class="quote-frame-shell" id="quoteFormShell" hidden>
+        <iframe class="quote-form-frame" id="quoteFormFrame" title="Horváth Kárpit ajánlatkérő űrlap" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
         <div class="turnstile-shell" id="turnstileShell">
           <p>Biztonsági ellenőrzés</p>
           <div id="turnstileWidget"></div>
           <small id="turnstileNotice">Kérjük, végezze el az ellenőrzést közvetlenül az űrlap elküldése előtt.</small>
         </div>
-        <iframe class="quote-form-frame" id="quoteFormFrame" title="Horváth Kárpit ajánlatkérő űrlap" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
       </div>
     </section>
   </main>
